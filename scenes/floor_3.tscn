@@ -30,7 +30,6 @@ size = Vector3(5.8842163, 1.9794922, 5.528076)
 size = Vector3(2.3651123, 4.8685913, 9.026733)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_yklvg"]
-size = Vector3(94.686295, 183, 31.309998)
 
 [node name="floor_3" type="Node3D" unique_id=69681479]
 
@@ -64,9 +63,9 @@ size = Vector3(22.300308, 5.558838, 8.949097)
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.33949995, -1.4524014, 12.817115)
 
 [node name="CSGBox3D6" type="CSGBox3D" parent="CSGCombiner3D" unique_id=672325108]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.1897583, -0.013893127, 35.772697)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.1897583, -0.013893127, 36.142273)
 operation = 2
-size = Vector3(2.65271, 2.8932953, 3.5102234)
+size = Vector3(2.65271, 2.8932953, 4.2493744)
 
 [node name="Models" type="Node3D" parent="." unique_id=296770182]
 
@@ -194,17 +193,18 @@ shape = SubResource("BoxShape3D_hfwcs")
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -8.892597, 5.2358294, -6.937793)
 shape = SubResource("BoxShape3D_hfwcs")
 
-[node name="ElevatorExit" type="Area3D" parent="." unique_id=1055746906]
-transform = Transform3D(0.014043013, 0, 0, 0, 0.014043013, 0, 0, 0, 0.014043013, -0.23738265, 2.761903, 35.215164)
+[node name="ExitElevator" type="Area3D" parent="." unique_id=1031401514]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4.180558, 35.72953)
 script = ExtResource("13_hfwcs")
 next_floor_path = "res://scenes/floor_4.tscn"
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="ElevatorExit" unique_id=1494170289]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 6.790024, 53.431885)
+[node name="CollisionShape3D" type="CollisionShape3D" parent="ExitElevator" unique_id=2045974769]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.5125694)
 shape = SubResource("BoxShape3D_yklvg")
 
 [connection signal="power_on" from="PowerSwitch" to="CSGCombiner3D/MovingPlatform" method="_on_power_switch_power_on"]
 [connection signal="body_entered" from="ResetZone" to="ResetZone" method="_on_body_entered"]
+[connection signal="body_entered" from="ExitElevator" to="ExitElevator" method="_on_body_entered"]
 
 [editable path="PowerSwitch"]
 [editable path="Player"]

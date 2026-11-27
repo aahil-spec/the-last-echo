@@ -227,7 +227,7 @@ shape = SubResource("BoxShape3D_gj0eg")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.282834, 0.19204295, 17.69015)
 
 [node name="Player" parent="." unique_id=98640684 instance=ExtResource("1_lsd4w")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.9866705, 2.3205585, 16.15974)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.9866705, 2.3205585, 17.559673)
 
 [node name="AutoPlatform" parent="." unique_id=2068224707 instance=ExtResource("2_mwdb2")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.5114837, 0.19943845, 15.72118)

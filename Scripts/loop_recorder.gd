@@ -17,10 +17,11 @@ func _physics_process(delta):
 		record_timer=0.0
 		
 func record_interaction(target:Node):
-	recorded_interactions.append({
-		"time":total_time,
-		"target_path":target.get_path()
-	})
+	if target and target.is_inside_tree():
+		recorded_interactions.append({
+			"time":total_time,
+			"target_path":target.get_path()
+		})
 func get_recorded_data() ->Array[Transform3D]:
 	return recorded_path
 	
