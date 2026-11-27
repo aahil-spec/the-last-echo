@@ -7,19 +7,19 @@ Where the player has 30 sec per floor to beat the level and solve the loop by re
   # WHAT WE BUILD
 
 # FLOOR 01
-This is a tutorial level where you learn about the time loop where you get introduces to the basic 30 second timer loop. The player have to sprint through the layout and reach the exit door before the timer runs out and resets your run.
+This is a tutorial level where you learn about the time loop where you get introduces to the basic 30 second timer loop. The player has to step on the pressure plate and then press R after that setp on the other pressure plate and then have to sprint through the layout and reach the exit door before the timer runs out and resets your run.
 
 # FLOOR 02
-This floor is synced buttons and doors : Adds buttons and door syncing. The player has to press the button to open a timed door, then rush through the door before the timer ends.If the timer ended before time the level restarts
+This floor is synced buttons and doors : Adds buttons and door syncing. The player has to press the button on the top of the staircase to open a timed door, then rush through the door before the timer ends.If the timer ended before time the level restarts
 
 # Floor 03
-This floor introduces the new Echo Recorder System that unlocks the games clone mechanics. Record an echo of your yourself pressing the button, then cross the gap while your clone keeps the way open.
+press the button on the right side of the wall and then press R that Records an echo of your yourself pressing the button, then cross the gap while your clone keeps the way open.
 
 # Floor 04
-This floor has Platforms and teleporter featuring moving platform over a danger pit that lead to a teleport console to take you up to the next floor.
+This floor has Platforms and teleporter featuring moving platform over a danger pit that lead to a teleport console to take you up to the next floor.You have to step on the pressure plate to open the door and press R and then step yourself on the moving platform then go ahead and go to the teleporter machine and click E to teleport
 
 # Floor 05
-This floor is so far the most challenging floor as it introduces as it introduces Laser hallway, The player sees the hallway of sweeping lasers linked to a hold-to-disable lever. So the player has to first record an echo holding down the lever to shut off the laser while you make a clean run to the final door and end the game   
+This floor is so far the most challenging floor as it introduces as it introduces Laser hallway, The player sees the hallway of sweeping lasers linked to a hold-to-disable lever. So the player has to first record an echo holding down the lever to shut off the laser while you make a clean run to the door
 
 # Controls
 
@@ -32,17 +32,16 @@ Record / Play echo : R
 Reset loop : Q 
 Pause : ESC
 
-(THE GAME IS STILL IN DEVELOPMENT CORE MECHANICS SUCH AS ECHO PRESSURE PLATES AND LIVERS PLAYABLE)
 
 # PLAYABLE
-The game is payable till floor 5
+The game is playable till floor 5
 
 # How to Play
 
 Open the project in Godot Engine (v4.6+ recommended).
 Open res://scenes/main_menu.tscn or floor_1.tscn.
 Hit  play and survive the time loops!
-Or Open this link :https://aahil1.itch.io/the-last-echo and download the zip file
+Or Open this link : https://aahil1.itch.io/the-last-echo and download the zip file
 
 # Screenshots
 
